@@ -7,6 +7,7 @@ Original language: Russian.
 Type: conceptual manuscript.
 Status: author draft v0.1, pending contributor approval. Not publicly released, not peer reviewed.
 Research programme: Cognitive metadynamics.
+Public attribution: MindGuard Research Contributors (provisional collective byline; individual identities withheld for privacy). This denotes actual contributors, not a claim of employment, institutional membership or a larger research team. Final attribution requires consent of all contributors. Individual authorship and contribution records should be retained privately; publication venues may require identity disclosure.
 
 The manuscript explores cognition as both accumulation of knowledge and transformation of the system through which knowledge is formed, interpreted and evaluated.
 
