@@ -20,3 +20,6 @@ The manuscript explores cognition as both accumulation of knowledge and transfor
 - Approve the public version.
 
 No author identities, manuscript text or private correspondence are disclosed in this registry. No DOI, journal acceptance or empirical validation is claimed.
+
+## Public editorial / Научно-популярная колонка
+- [MG-EDITORIAL-001 — Кто управляет: вы или ИИ? Вы уверены, что это ваша задача?](MG-EDITORIAL-001-who-sets-your-goal-ru.md) — 28 December 2026. Public Russian-language commentary, not peer-reviewed, no new experimental results. Published under the independent MindGuard Research Lab initiative.
